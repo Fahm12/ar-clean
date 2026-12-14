@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ar-clean"
+version = "0.1.0"
+description = "Clean Arabic-Indic digits, money cells, dates and Arabic text before analysis."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Fahmy Waleed"}]
+keywords = ["arabic", "nlp", "data-cleaning", "egypt", "pandas", "csv"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Natural Language :: Arabic",
+    "Topic :: Text Processing :: Linguistic",
+]
+dependencies = []
+
+[project.scripts]
+ar-clean = "ar_clean.cli:main"
+
+[tool.setuptools]
+packages = ["ar_clean"]

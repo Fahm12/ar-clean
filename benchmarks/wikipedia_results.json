@@ -1,0 +1,20 @@
+{
+  "source": "Arabic Wikipedia random articles via ar.wikipedia.org API",
+  "collected_at": "2026-12-14",
+  "articles": 5440,
+  "sentences": 1500,
+  "chars_raw": 132200,
+  "chars_normalized": 130969,
+  "chars_removed_pct": 0.93,
+  "sentences_with_tashkeel_pct": 18.67,
+  "sentences_with_tatweel_pct": 3.33,
+  "sentences_with_bidi_controls_pct": 1.27,
+  "sentences_with_arabic_indic_digits_pct": 0.33,
+  "tokens": 22255,
+  "distinct_tokens_raw": 9530,
+  "distinct_tokens_normalized": 9284,
+  "vocabulary_reduction_pct": 2.58,
+  "throughput_sentences_per_second": 108485.8,
+  "example_raw": "جان بيزيم (البولندية: Jan Beyzym) (15 مايو 1850 - 2 أكتوبر 1912) كاهن بولندي يسوعي وقد تطوب في 18 أغسطس 2002 من قبل البا",
+  "example_normalized": "جان بيزيم (البولنديه: Jan Beyzym) (15 مايو 1850 - 2 اكتوبر 1912) كاهن بولندي يسوعي وقد تطوب في 18 اغسطس 2002 من قبل البا"
+}

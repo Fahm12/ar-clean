@@ -1,0 +1,19 @@
+{
+  "fixture": "data/pos_export_synthetic.csv",
+  "rows": 1000,
+  "numeric_cells": 3000,
+  "naive_numeric_failures": 2000,
+  "naive_numeric_failure_pct": 66.7,
+  "ar_clean_numeric_failures": 0,
+  "ar_clean_numeric_failure_pct": 0.0,
+  "date_cells": 1000,
+  "naive_date_failures": 352,
+  "naive_date_failure_pct": 35.2,
+  "ar_clean_date_failures": 0,
+  "ar_clean_date_failure_pct": 0.0,
+  "customer_names_changed_by_normalize": 863,
+  "sample_raw_total": "٨٬٠٤٨٫٠٧ ج.م",
+  "sample_parsed_total": "8048.07",
+  "sample_raw_date": "24/02/2026",
+  "sample_parsed_date": "2026-02-24"
+}
